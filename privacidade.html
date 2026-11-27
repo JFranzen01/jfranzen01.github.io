@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Gimble</title>
+<style>
+  :root{--bg:#08090B;--anel:#D8C9B2;--texto:#CFC3AE;--nucleo:#ECDEC4;--ambar:#E89632}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--texto);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+       padding:72px 24px 96px}
+  main{max-width:660px;margin:0 auto}
+  h1{color:var(--nucleo);font-size:26px;font-weight:600;margin:0 0 4px}
+  .sub{color:#6d665c;font-size:13px;margin:0 0 40px}
+  h2{color:var(--anel);font-size:15px;font-weight:600;letter-spacing:.09em;
+     text-transform:uppercase;margin:38px 0 12px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:20px}
+  li{margin-bottom:8px}
+  code{background:#15171a;color:var(--nucleo);padding:1px 6px;border-radius:3px;font-size:13px}
+  a{color:var(--ambar);text-decoration:none;border-bottom:1px solid rgba(232,150,50,.35)}
+  a:hover{border-bottom-color:var(--ambar)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid #1d1f23;
+         color:#6d665c;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade do Gimble</h1>
+  <p class="sub">Atualizada em 27 de novembro de 2026</p>
+
+  <p>O Gimble é um assistente pessoal de voz instalado e executado no computador do próprio
+     usuário. Não existe servidor do Gimble: não há cadastro, não há conta e nenhuma informação
+     é enviada para uma infraestrutura do desenvolvedor.</p>
+
+  <h2>Dados acessados</h2>
+  <p>Quando o usuário conecta a conta Google, o Gimble pede apenas estas permissões:</p>
+  <ul>
+    <li><strong>Agenda (somente leitura)</strong> — para falar os compromissos do dia.</li>
+    <li><strong>Gmail (somente leitura)</strong> — para avisar sobre e-mails importantes e lê-los
+        em voz alta quando solicitado.</li>
+    <li><strong>Gmail (criar e enviar)</strong> — para escrever respostas. Nenhuma mensagem é
+        enviada sem uma confirmação falada pelo usuário para aquele rascunho específico. O Gimble
+        não apaga e-mails, não encaminha, não altera marcadores e não envia nada de forma
+        automática ou agendada.</li>
+    <li><strong>Tarefas (somente leitura)</strong> — para listar pendências com prazo.</li>
+    <li><strong>Drive (apenas arquivos criados pelo app)</strong> — para salvar documentos que o
+        próprio Gimble gerar, quando o usuário pedir. O Gimble não lê os demais arquivos do Drive.</li>
+  </ul>
+  <p>Se o usuário conectar a agenda do iCloud, o Gimble lê e cria compromissos nessa agenda,
+     usando uma senha específica de app gerada pelo próprio usuário.</p>
+
+  <h2>Onde os dados ficam</h2>
+  <ul>
+    <li>E-mails, compromissos e tarefas são processados no computador do usuário e não são
+        armazenados em nenhum servidor.</li>
+    <li>As credenciais de acesso ficam no Gerenciador de Credenciais do Windows, nunca em
+        arquivos de texto e nunca em repositórios de código.</li>
+    <li>Os registros de funcionamento guardam apenas dados técnicos (horário, duração, erros).
+        Conteúdo de e-mail não é registrado.</li>
+  </ul>
+
+  <h2>Serviços de terceiros</h2>
+  <p>O Gimble usa serviços externos em situações específicas, sempre com retenção zero de dados
+     configurada, ou seja, o provedor não armazena nem usa o conteúdo para treinar modelos:</p>
+  <ul>
+    <li><strong>Modelos de linguagem</strong> (Groq e, como reserva, OpenRouter) — recebem a
+        pergunta feita por voz. No caso de uma resposta de e-mail, recebem o e-mail que está
+        sendo respondido e a instrução ditada pelo usuário. A caixa de entrada nunca é enviada.</li>
+    <li><strong>Google Cloud Text-to-Speech</strong> — recebe o texto que será falado em voz alta,
+        para gerar o áudio.</li>
+    <li><strong>Reconhecimento de voz</strong> — roda inteiramente no computador do usuário
+        (whisper.cpp). O áudio não sai da máquina.</li>
+  </ul>
+  <p>Nenhum dado é vendido, compartilhado com anunciantes ou usado para publicidade. O uso de
+     informações obtidas das APIs do Google segue a
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados
+     do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+  <h2>Revogar o acesso</h2>
+  <ul>
+    <li>Na própria tela do Gimble, em Conexões, há a opção de desconectar cada conta.</li>
+    <li>No Google, em
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+        basta remover o acesso do aplicativo.</li>
+    <li>No iCloud, basta apagar a senha específica de app em
+        <a href="https://account.apple.com">account.apple.com</a>.</li>
+  </ul>
+  <p>Como nada é armazenado fora do computador do usuário, remover o aplicativo elimina
+     qualquer dado remanescente.</p>
+
+  <h2>Alterações e contato</h2>
+  <p>Mudanças nesta política serão publicadas nesta mesma página, com a data de atualização
+     no topo. Para qualquer dúvida:
+     <a href="mailto:jvfranzen@gmail.com">jvfranzen@gmail.com</a></p>
+
+  <footer><a href="index.html">Voltar ao início</a> · Projeto pessoal, sem vínculo com o Google ou a Apple.</footer>
+</main>
+</body>
+</html>
